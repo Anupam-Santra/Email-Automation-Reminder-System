@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────────────────────
+# .gitignore — Email Automation & Reminder System
+# ─────────────────────────────────────────────────────────────
+
+# Environment (NEVER commit real credentials)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+.env/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs (optional: commit sample logs only)
+logs/*.log
+
+# Outputs (optional: commit sample reports only)
+# outputs/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

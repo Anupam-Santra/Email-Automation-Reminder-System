@@ -1,0 +1,22 @@
+Subject: {subject}
+
+Dear {name},
+
+This is a friendly reminder from the Automation System regarding an upcoming meeting.
+
+📅 Meeting Details:
+--------------------------------------------------
+Meeting   : {subject}
+Date      : {scheduled_date}
+Time      : {scheduled_time}
+Priority  : {priority}
+Notes     : {notes}
+--------------------------------------------------
+
+Please ensure you are prepared and available at the scheduled time.
+
+If you have any conflicts, kindly notify your manager at the earliest.
+
+Best Regards,
+Automated Reminder System
+Enterprise Operations Team

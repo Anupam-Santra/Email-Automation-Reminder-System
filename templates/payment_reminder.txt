@@ -1,0 +1,22 @@
+Subject: {subject}
+
+Dear {name},
+
+This is an automated payment reminder from the Finance Department.
+
+💰 Payment Notice:
+--------------------------------------------------
+Subject   : {subject}
+Due Date  : {scheduled_date}
+Time      : {scheduled_time}
+Priority  : {priority}
+Details   : {notes}
+--------------------------------------------------
+
+Kindly process the payment at the earliest to avoid late fees or service interruptions.
+
+For payment queries, contact the Finance team immediately.
+
+Best Regards,
+Finance Automated Reminder System
+Finance & Accounts Department

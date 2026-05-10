@@ -1,0 +1,11 @@
+reminder_id,contact_id,reminder_type,subject,scheduled_date,scheduled_time,priority,status,notes
+R001,1,Meeting Alert,Sprint Planning Meeting Tomorrow,2025-05-15,09:00,High,Pending,Please prepare your sprint backlog
+R002,2,HR Reminder,Monthly Performance Review Due,2025-05-16,10:00,High,Pending,Submit KPI forms before EOD
+R003,3,Follow-up,Follow-up on Q2 Proposal,2025-05-15,11:00,Medium,Pending,Client waiting for revised quote
+R004,4,Task Notification,Server Migration Checklist,2025-05-17,09:30,High,Pending,Review and sign off migration plan
+R005,5,Payment Reminder,Invoice INV-2025-045 Due,2025-05-18,08:00,High,Pending,Payment overdue by 5 days
+R006,6,Webinar Reminder,Digital Marketing Summit 2025,2025-05-19,14:00,Medium,Pending,Register before seats fill up
+R007,7,Meeting Alert,Infrastructure Review Call,2025-05-15,15:00,Medium,Pending,Zoom link shared on Slack
+R008,8,HR Reminder,Onboarding Documents Pending,2025-05-16,10:30,High,Pending,New joinee docs must be collected
+R009,9,Follow-up,Renewal Opportunity - Client XYZ,2025-05-20,11:00,High,Pending,Contract expires end of month
+R010,10,Task Notification,Q2 Status Report Submission,2025-05-21,09:00,Medium,Pending,Submit to Ops Director by noon

@@ -1,0 +1,22 @@
+Subject: {subject}
+
+Dear {name},
+
+Don't miss out! You have a webinar/event coming up.
+
+🎯 Event Details:
+--------------------------------------------------
+Event     : {subject}
+Date      : {scheduled_date}
+Time      : {scheduled_time}
+Priority  : {priority}
+Notes     : {notes}
+--------------------------------------------------
+
+Please confirm your registration and save the date on your calendar.
+
+Webinar links and joining details will be shared 30 minutes before the event.
+
+Best Regards,
+Events & Webinar Automated System
+Learning & Development Team

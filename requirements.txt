@@ -1,0 +1,22 @@
+# ─────────────────────────────────────────────────────────
+# Email Automation & Reminder System — Requirements
+# Install with: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────
+
+# Core Dashboard
+dash==2.17.1
+dash-bootstrap-components==1.6.0
+plotly==5.22.0
+
+# Data Handling
+pandas==2.2.2
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# Scheduling (CLI mode)
+schedule==1.2.2
+
+# Email (built-in, listed for clarity)
+# smtplib  — Python standard library
+# email    — Python standard library

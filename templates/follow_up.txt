@@ -1,0 +1,21 @@
+Subject: {subject}
+
+Dear {name},
+
+This is an automated follow-up reminder from the Sales & Operations System.
+
+🔁 Follow-up Details:
+--------------------------------------------------
+Subject   : {subject}
+Follow-up : {scheduled_date} at {scheduled_time}
+Priority  : {priority}
+Notes     : {notes}
+--------------------------------------------------
+
+Please take necessary action on this follow-up at the earliest opportunity.
+
+Timely follow-ups are critical to maintaining strong client relationships.
+
+Best Regards,
+Automated Follow-up System
+Sales & Operations Team

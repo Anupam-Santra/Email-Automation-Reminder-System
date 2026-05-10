@@ -1,0 +1,21 @@
+Subject: {subject}
+
+Dear {name},
+
+You have a pending task that requires your attention.
+
+✅ Task Details:
+--------------------------------------------------
+Task      : {subject}
+Deadline  : {scheduled_date} at {scheduled_time}
+Priority  : {priority}
+Notes     : {notes}
+--------------------------------------------------
+
+Please ensure this task is completed before the deadline.
+
+Mark the task as complete in the project tracker once done.
+
+Best Regards,
+Task Notification System
+Operations & Project Management Team

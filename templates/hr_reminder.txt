@@ -1,0 +1,22 @@
+Subject: {subject}
+
+Dear {name},
+
+The HR Department has an important reminder for you.
+
+📋 HR Notice:
+--------------------------------------------------
+Subject   : {subject}
+Due Date  : {scheduled_date}
+Time      : {scheduled_time}
+Priority  : {priority}
+Details   : {notes}
+--------------------------------------------------
+
+Please ensure this is completed on time to avoid any HR compliance issues.
+
+For any queries, please reach out to the HR team directly.
+
+Best Regards,
+HR Automated Reminder System
+Human Resources Department

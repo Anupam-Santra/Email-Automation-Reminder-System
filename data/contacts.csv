@@ -1,0 +1,11 @@
+id,name,email,department,role,phone
+1,Arjun Sharma,arjun.sharma@example.com,Engineering,Software Developer,9876543210
+2,Priya Mehta,priya.mehta@example.com,HR,HR Manager,9876543211
+3,Rahul Verma,rahul.verma@example.com,Sales,Sales Executive,9876543212
+4,Sneha Iyer,sneha.iyer@example.com,Operations,Operations Lead,9876543213
+5,Amit Kulkarni,amit.kulkarni@example.com,Finance,Finance Analyst,9876543214
+6,Divya Nair,divya.nair@example.com,Marketing,Marketing Manager,9876543215
+7,Kiran Reddy,kiran.reddy@example.com,Engineering,DevOps Engineer,9876543216
+8,Anjali Singh,anjali.singh@example.com,HR,Recruiter,9876543217
+9,Vikram Joshi,vikram.joshi@example.com,Sales,Account Manager,9876543218
+10,Meera Pillai,meera.pillai@example.com,Operations,Project Coordinator,9876543219
